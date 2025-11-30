@@ -1,0 +1,74 @@
+.dashboard-container {
+  animation: fadeIn 1s ease;
+  margin-top: 40px;
+  text-align: center;
+}
+
+.dashboard-card {
+  background: white;
+  padding: 25px;
+  width: 380px;
+  margin: auto;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.18);
+  animation: slideUp 0.7s ease-out;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.dashboard-input {
+  width: 90%;
+  padding: 12px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+.dashboard-input:focus {
+  border-color: #4c8bf5;
+  transform: scale(1.05);
+}
+
+.db-btn {
+  margin-top: 12px;
+  width: 90%;
+  padding: 12px;
+  font-size: 16px;
+  background: #4c8bf5;
+  border: none;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.db-btn:hover {
+  background: #3b6fd8;
+  transform: scale(1.08);
+}
+
+.logout-btn {
+  background: red;
+}
+
+.logout-btn:hover {
+  background: darkred;
+}
+
+.history-btn {
+  background: #00b894;
+}
+
+.history-btn:hover {
+  background: #009d7c;
+}

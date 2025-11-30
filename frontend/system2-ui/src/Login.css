@@ -1,0 +1,92 @@
+/* Page fade-in */
+.login-wrapper {
+  animation: fadeIn 0.8s ease-out;
+  text-align: center;
+  margin-top: 50px;
+}
+
+/* Fade animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Card container */
+.login-box {
+  width: 350px;
+  background: #fff;
+  padding: 25px;
+  margin: auto;
+  border-radius: 12px;
+  box-shadow: 0 3px 20px rgba(0,0,0,0.12);
+  animation: slideUp 0.7s ease-out;
+}
+
+/* Slide animation */
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Inputs */
+.login-input {
+  width: 90%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.login-input:focus {
+  border-color: #4a90e2;
+  transform: scale(1.04);
+}
+
+/* Buttons */
+.login-btn {
+  width: 90%;
+  padding: 12px;
+  background: #4a90e2;
+  border: none;
+  color: white;
+  margin-top: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.25s;
+  font-size: 16px;
+}
+
+.login-btn:hover {
+  background: #357ABD;
+  transform: scale(1.07);
+}
+
+/* Back Button */
+.back-btn {
+  width: 90%;
+  background: gray;
+}
+
+.back-btn:hover {
+  background: #777;
+}
+
+/* Error shake animation */
+.error-shake {
+  animation: shake 0.3s linear;
+}
+
+@keyframes shake {
+  20% { transform: translateX(-5px); }
+  40% { transform: translateX(5px); }
+  60% { transform: translateX(-5px); }
+  80% { transform: translateX(5px); }
+  100% { transform: translateX(0); }
+}
+
+.error-text {
+  color: red;
+  font-weight: bold;
+  margin-top: 10px;
+}
